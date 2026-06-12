@@ -42,3 +42,7 @@ applicationId = "com.example.audio_gender_recognition"
 flutter {
     source = "../.."
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
